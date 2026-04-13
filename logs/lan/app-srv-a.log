@@ -1,0 +1,17 @@
+Apr 12 01:50:03 APP-SRV-A systemd[1]: Started smb.service
+Apr 12 02:01:11 APP-SRV-A sshd[1411]: Failed password for invalid user admin from 192.168.20.60 port 49210 ssh2
+Apr 12 02:03:44 APP-SRV-A sshd[1458]: Accepted publickey for opssvc from 192.168.20.60 port 49288 ssh2
+Apr 12 02:04:03 APP-SRV-A sudo: opssvc : TTY=pts/0 ; PWD=/opt/tools ; USER=root ; COMMAND=/usr/bin/find /srv/data -type f -mtime -3
+Apr 12 02:10:22 APP-SRV-A kernel: CIFS VFS: Server BACKUP-SRV-B has not responded in 180 seconds. Reconnecting...
+Apr 12 02:11:36 APP-SRV-A smbd[1660]: connect to service finance from 192.168.20.25 (192.168.20.25)
+Apr 12 02:12:01 APP-SRV-A smbd[1660]: write_data: high throughput client=192.168.20.25 share=finance bytes=52428800
+Apr 12 02:13:14 APP-SRV-A smbd[1660]: write_data: high throughput client=192.168.20.25 share=finance bytes=73400320
+Apr 12 02:15:42 APP-SRV-A nginx[1780]: 192.168.20.44 - - "GET /health HTTP/1.1" 200 13 "-" "curl/8.1.2"
+Apr 12 02:16:09 APP-SRV-A sshd[1890]: Failed password for root from 192.168.20.44 port 50120 ssh2
+Apr 12 02:18:21 APP-SRV-A sudo: opssvc : TTY=pts/0 ; PWD=/srv/data ; USER=root ; COMMAND=/bin/tar -czf /tmp/audit-20260412.tgz /srv/data/finance /srv/data/contracts
+Apr 12 02:19:08 APP-SRV-A systemd[1]: Started rsync-push.service
+Apr 12 02:19:10 APP-SRV-A rsync-push[1944]: pushing /tmp/audit-20260412.tgz to 192.168.20.25::vault/incoming
+Apr 12 02:22:55 APP-SRV-A kernel: possible SYN flooding on port 445. Sending cookies.
+Apr 12 02:24:41 APP-SRV-A smbd[1660]: disconnect client=192.168.20.25 share=finance
+Apr 12 02:27:28 APP-SRV-A rsync-push[1944]: transfer complete bytes=188743680
+Apr 12 02:29:11 APP-SRV-A sshd[1458]: pam_unix(sshd:session): session closed for user opssvc

@@ -1,0 +1,50 @@
+Apr 11 20:05:12 CPE-A %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: fieldops] [Source: 192.168.20.60]
+Apr 11 20:07:44 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show version
+Apr 11 20:08:02 CPE-A %SEC_LOGIN-5-LOGOUT: User fieldops logged out [Source: 192.168.20.60]
+Apr 11 22:15:33 CPE-A %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: fieldops] [Source: 192.168.20.60]
+Apr 11 22:16:01 CPE-A %SEC_LOGIN-5-LOGOUT: User fieldops logged out [Source: 192.168.20.60]
+Apr 11 23:58:12 CPE-A %LINK-3-UPDOWN: Interface GigabitEthernet0/1, changed state to up
+Apr 12 00:02:44 CPE-A %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: nocadmin] [Source: 203.0.113.10] [localport: 22]
+Apr 12 00:58:41 CPE-A %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: nocadmin] [Source: 203.0.113.10] [localport: 22]
+Apr 12 00:59:02 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:nocadmin logged command:show interfaces description
+Apr 12 01:00:11 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:nocadmin logged command:show logging
+Apr 12 01:01:26 CPE-A %SEC_LOGIN-5-LOGOUT: User nocadmin logged out [Source: 203.0.113.10]
+Apr 12 01:11:08 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 192.168.20.60] [localport: 22]
+Apr 12 01:11:13 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: root] [Source: 192.168.20.60] [localport: 22]
+Apr 12 01:13:31 CPE-A %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: fieldops] [Source: 192.168.20.60] [localport: 22]
+Apr 12 01:14:05 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show running-config
+Apr 12 01:14:11 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show ip interface brief
+Apr 12 01:14:26 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show access-lists
+Apr 12 01:17:02 CPE-A %SYS-5-CONFIG_I: Configured from console by fieldops on vty0 (192.168.20.60)
+Apr 12 01:17:04 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:archive config
+Apr 12 01:18:44 CPE-A %SNMP-5-COLDSTART: SNMP agent on host CPE-A is undergoing a cold start
+Apr 12 01:37:19 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: nocadmin] [Source: 203.0.113.11] [localport: 22]
+Apr 12 01:37:42 CPE-A %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: nocadmin] [Source: 203.0.113.11] [localport: 22]
+Apr 12 01:38:15 CPE-A %SEC_LOGIN-5-LOGOUT: User nocadmin logged out [Source: 203.0.113.11]
+Apr 12 01:42:10 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 192.168.20.44] [localport: 22]
+Apr 12 01:42:17 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: guest] [Source: 192.168.20.44] [localport: 22]
+Apr 12 01:59:52 CPE-A %SNMP-3-AUTHFAIL: Authentication failure for SNMP req from host 192.168.20.44
+Apr 12 02:03:05 CPE-A %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: fieldops] [Source: 192.168.20.60] [localport: 22]
+Apr 12 02:03:26 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show ip nat translations
+Apr 12 02:04:10 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show arp
+Apr 12 02:07:58 CPE-A %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to up
+Apr 12 02:08:15 CPE-A %SEC_LOGIN-5-LOGOUT: User fieldops logged out [Source: 192.168.20.60]
+Apr 12 02:11:48 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 203.0.113.55] [localport: 22]
+Apr 12 02:11:55 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: root] [Source: 203.0.113.55] [localport: 22]
+Apr 12 02:12:09 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: support] [Source: 203.0.113.55] [localport: 22]
+Apr 12 02:12:44 CPE-A %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: fieldops] [Source: 203.0.113.55] [localport: 22]
+Apr 12 02:12:58 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show running-config
+Apr 12 02:13:06 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show access-lists
+Apr 12 02:13:14 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show ip ssh
+Apr 12 02:13:27 CPE-A %PARSER-5-CFGLOG_LOGGEDCMD: User:fieldops logged command:show ip http server status
+Apr 12 02:13:42 CPE-A %SEC_LOGIN-5-LOGOUT: User fieldops logged out [Source: 203.0.113.55]
+Apr 12 02:14:03 CPE-A %HTTPD-6-LOGIN_SUCCESS: Login Success [user: fieldops] [Source: 203.0.113.55]
+Apr 12 02:14:21 CPE-A %HTTPD-6-LOGOUT: Logout Success [user: fieldops] [Source: 203.0.113.55]
+Apr 12 02:14:44 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 198.51.100.90] [localport: 22]
+Apr 12 02:16:01 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 198.51.100.90] [localport: 22]
+Apr 12 02:19:12 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: ops] [Source: 198.51.100.90] [localport: 22]
+Apr 12 02:24:41 CPE-A %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 203.0.113.12 started - CLI initiated
+Apr 12 02:31:08 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 192.168.20.44] [localport: 22]
+Apr 12 02:33:49 CPE-A %SNMP-3-AUTHFAIL: Authentication failure for SNMP req from host 192.168.20.44
+Apr 12 02:35:12 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 203.0.113.55] [localport: 22]
+Apr 12 02:35:18 CPE-A %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: root] [Source: 203.0.113.55] [localport: 22]

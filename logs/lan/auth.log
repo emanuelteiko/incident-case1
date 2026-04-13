@@ -1,0 +1,12 @@
+Apr 12 00:58:41 AUTH cpe-a: user=nocadmin src=203.0.113.10 action=ssh status=success
+Apr 12 01:37:42 AUTH cpe-a: user=nocadmin src=203.0.113.11 action=ssh status=success
+Apr 12 01:58:41 AUTH central-directory: user=opssvc src=192.168.20.60 action=kerberos_tgt status=success
+Apr 12 02:03:44 AUTH app-srv-a: user=opssvc src=192.168.20.60 action=ssh_pubkey status=success
+Apr 12 02:11:48 AUTH cpe-a: user=admin src=203.0.113.55 action=ssh status=failure
+Apr 12 02:11:55 AUTH cpe-a: user=root src=203.0.113.55 action=ssh status=failure
+Apr 12 02:12:44 AUTH cpe-a: user=fieldops src=203.0.113.55 action=ssh status=success
+Apr 12 02:14:03 AUTH cpe-a: user=fieldops src=203.0.113.55 action=http status=success
+Apr 12 02:15:58 AUTH app-srv-a: user=root src=192.168.20.44 action=ssh_password status=failure
+Apr 12 02:16:01 AUTH cpe-a: user=fieldops src=192.168.20.60 action=ssh status=success
+Apr 12 02:17:12 AUTH cpe-a: user=netmon src=192.168.20.44 action=snmp status=failure
+Apr 12 02:18:22 AUTH app-srv-a: user=opssvc src=192.168.20.60 action=sudo status=success

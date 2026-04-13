@@ -1,0 +1,17 @@
+Telecom Managed CPE Access Policy
+=================================
+
+Approved management sources:
+- NOC subnet: 203.0.113.0/27
+- Bastion hosts:
+  - 203.0.113.10
+  - 203.0.113.11
+
+Approved protocols:
+- SSH only for CLI management
+- SNMPv3 only for monitoring
+- HTTPS for web management disabled by policy
+
+Customer LAN should not directly manage CPE unless approved by exception.
+Branch-to-branch Ethernet VPN should be limited to approved management use
+Inter-site traffic should be limited to documented business flows.

@@ -1,0 +1,44 @@
+Telecom Managed Service Topology
+================================
+
+                 Customer Site A                                  Customer Site B
+            ------------------------                         ------------------------
+            LAN-A: 192.168.10.0/24                           LAN-B: 192.168.20.0/24
+              |                                                   |
+      192.168.10.10 APP-SRV-A                            192.168.20.25 BACKUP-SRV-B
+      192.168.10.50 ADMIN-PC-A                           192.168.20.60 ADMIN-PC-B
+              |                                                   |
+          ge0/2|                                               ge0/2|
+           [ CPE-A ]                                         [ CPE-B ]
+      ge0/0 = Internet WAN                              ge0/0 = Internet WAN
+      ge0/1 = Ethernet VPN UNI                          ge0/1 = Ethernet VPN UNI
+      loop0 = 172.16.100.11                             loop0 = 172.16.100.12
+              |                                                   |
+              |                                                   |
+         [ Service Node A ]=============================== [ Service Node B ]
+           agg-a1 / pe-a1           Telecom MPLS / EVC          pe-b1 / agg-b1
+
+Services
+--------
+1. Internet service:
+   - CPE-A WAN public IP: 198.51.100.26/30
+   - CPE-B WAN public IP: 198.51.100.30/30
+   - Customer LAN uses NAT overload on both CPEs
+
+2. Ethernet VPN service:
+   - Site A LAN 192.168.10.0/24 reachable from Site B
+   - Site B LAN 192.168.20.0/24 reachable from Site A
+   - Intended business use: file replication and admin access between specific hosts only
+
+Managed Scope
+-------------
+- Telecom manages both CPE devices
+- Telecom also manages limited LAN assets:
+  - APP-SRV-A
+  - BACKUP-SRV-B
+
+Reported Problem
+----------------
+- Customer reports intermittent slowness on Ethernet VPN file access
+- Backup jobs between Site B and A are taken longer then normal
+They are worried  about their security

@@ -1,0 +1,11 @@
+Apr 12 01:48:44 BACKUP-SRV-B systemd[1]: Started backup-agent.service
+Apr 12 02:05:51 BACKUP-SRV-B backup-agent[1211]: scheduled replication window opened
+Apr 12 02:11:32 BACKUP-SRV-B mount.cifs[1450]: mounted //192.168.10.10/finance on /mnt/finance
+Apr 12 02:12:00 BACKUP-SRV-B backup-agent[1211]: throughput spike src=192.168.10.10 dst=/mnt/finance rate=88MB/s
+Apr 12 02:13:20 BACKUP-SRV-B backup-agent[1211]: throughput spike src=192.168.10.10 dst=/mnt/finance rate=97MB/s
+Apr 12 02:14:10 BACKUP-SRV-B backup-agent[1211]: throughput spike src=192.168.10.10 dst=/mnt/finance rate=110MB/s
+Apr 12 02:14:30 BACKUP-SRV-B backup-agent[1211]: throughput spike src=192.168.10.10 dst=/mnt/finance rate=125MB/s
+Apr 12 02:18:59 BACKUP-SRV-B rsyncd[1602]: connect from app-srv-a (192.168.10.10)
+Apr 12 02:19:11 BACKUP-SRV-B rsyncd[1602]: rsync to /vault/incoming filename=audit-20260412.tgz bytes=188743680
+Apr 12 02:26:10 BACKUP-SRV-B backup-agent[1211]: replication window still active beyond normal schedule
+Apr 12 02:28:02 BACKUP-SRV-B rsyncd[1602]: disconnect from 192.168.10.10

@@ -1,0 +1,9 @@
+Apr 11 23:52:19 CPE-B %LINK-3-UPDOWN: Interface GigabitEthernet0/1, changed state to up
+Apr 12 00:01:22 CPE-B %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: nocadmin] [Source: 203.0.113.10] [localport: 22]
+Apr 12 01:06:45 CPE-B %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: nocadmin] [Source: 203.0.113.11] [localport: 22]
+Apr 12 01:07:00 CPE-B %PARSER-5-CFGLOG_LOGGEDCMD: User:nocadmin logged command:show interfaces description
+Apr 12 01:07:18 CPE-B %PARSER-5-CFGLOG_LOGGEDCMD: User:nocadmin logged command:show bridge 200
+Apr 12 01:08:42 CPE-B %SEC_LOGIN-5-LOGOUT: User nocadmin logged out [Source: 203.0.113.11]
+Apr 12 02:02:51 CPE-B %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: test] [Source: 192.168.10.10] [localport: 22]
+Apr 12 02:03:08 CPE-B %SEC_LOGIN-4-LOGIN_FAILED: Login failed [user: admin] [Source: 192.168.10.10] [localport: 22]
+Apr 12 02:28:07 CPE-B %LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to administratively up

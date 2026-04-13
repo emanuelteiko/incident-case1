@@ -1,0 +1,6 @@
+Apr 12 01:58:01 SN-B %L2VPN-5-SERVICE_UP: EVC 200 customer NORTHBRIDGE-EVPN-B up
+Apr 12 02:10:54 SN-B %ETHERNET-6-MAC_MOVE: MAC 00:50:56:ab:90:11 moved from Te1/1.si200 to Te1/48.si200 bridge-domain 200
+Apr 12 02:11:01 SN-B %ETHERNET-6-MAC_MOVE: MAC 00:50:56:ab:90:11 moved from Te1/48.si200 to Te1/1.si200 bridge-domain 200
+Apr 12 02:12:39 SN-B %QOS-4-QUEUE_HIGH: Service instance 200 outbound queue above threshold for 19 seconds
+Apr 12 02:14:10 SN-B %QOS-4-QUEUE_HIGH: Service instance 200 outbound queue above threshold for 29 seconds
+Apr 12 02:27:54 SN-B %QOS-4-QUEUE_HIGH: Service instance 200 outbound queue above threshold for 20 seconds

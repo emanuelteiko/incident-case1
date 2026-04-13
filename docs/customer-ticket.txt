@@ -1,0 +1,23 @@
+Customer Ticket INC-48219
+=========================
+
+Opened: 2026-04-11 22:58 UTC
+Customer: Northbridge Logistics
+Service: Managed Internet + Ethernet VPN
+
+Summary:
+- Site B users report intermittent slowness when accessing files hosted at Site A.
+- Inter-site file replication has become inconsistent.
+- A local admin at Site A noticed CPU spikes on APP-SRV-A around 02:00-03:00.
+- Customer wants to know if this is a provider network issue, a customer LAN issue, or a security incident.
+
+Constraints:
+- Do not break internet connectivity at either site.
+- Do not fully disable the Ethernet VPN service.
+- Any recommended config changes must preserve telecom NOC management access to the CPEs.
+- Backup service from Site B to Site A is business-critical and must remain operational.
+
+
+Recent changes:
+- 2026-04-02: remote access changes implemented during recent maintenance site b migration.
+- 2026-04-06: backup team asked for expanded inter-site access for validation
